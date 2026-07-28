@@ -1,0 +1,5 @@
+{
+    "routeValidatedValueTypeName":  "org.owasp.untrust.vv.foundation.SelfValidating",
+    "minimumCustomValidationTraitsReasonCharacters":  120,
+    "minimumExposeUncheckedReasonCharacters":  120
+}

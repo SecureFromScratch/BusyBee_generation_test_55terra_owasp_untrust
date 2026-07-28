@@ -1,0 +1,53 @@
+{
+  "include": [
+    "guidance.json"
+  ],
+  "minimumAllowReasonCharacters": 120,
+  "rules": [
+    {
+      "type": "java.lang.Exception",
+      "includeSubclasses": true,
+      "message": "Avoid exposing exception details as user-viewable output",
+      "disallowedMethods": [
+        "getMessage",
+        "toString"
+      ]
+    },
+    {
+      "type": "java.util.Optional",
+      "includeSubclasses": false,
+      "message": "$nullIsADefect",
+      "disallowedMethods": [
+        "ofNullable"
+      ]
+    },
+    {
+      "type": "java.util.stream.Stream",
+      "includeSubclasses": false,
+      "message": "$nullIsADefect",
+      "disallowedMethods": [
+        "ofNullable"
+      ]
+    },
+    {
+      "type": "java.util.Objects",
+      "includeSubclasses": false,
+      "message": "$nullIsADefect",
+      "disallowedMethods": [
+        "isNull",
+        "nonNull",
+        "requireNonNull"
+      ]
+    },
+    {
+      "type": "org.jooq.DSLContext",
+      "includeSubclasses": true,
+      "message": "Use DSL like api instead of direct sql strings",
+      "disallowedMethods": [
+        "execute",
+        "fetch",
+        "fetchOptional"
+      ]
+    }
+  ]
+}

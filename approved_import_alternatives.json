@@ -1,0 +1,63 @@
+{
+    "owasp.untrust.BoxedPath": {
+        "replaces": [
+            "java.io.File",
+            "java.nio.file.Path",
+            "java.nio.file.Paths"
+        ],
+        "dependency": "io.github.owasp-untrust:untrust-boxedpath",
+        "message": "Sandbox file access to a specific folder. OWASP Untrust BoxedPath: https://github.com/owasp-untrust/boxed_path_java Maven: io.github.owasp-untrust:untrust-boxedpath"
+    },
+    "org.jooq.DSLContext": {
+        "replaces": [
+            "java.sql.Connection",
+            "java.sql.DriverManager",
+            "java.sql.Statement",
+            "java.sql.PreparedStatement",
+            "java.sql.CallableStatement",
+            "java.sql.ResultSet",
+            "javax.sql.RowSet",
+            "org.springframework.jdbc.core.JdbcTemplate",
+            "org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate",
+            "org.springframework.jdbc.core.JdbcOperations",
+            "org.springframework.jdbc.core.simple.*",
+            "org.springframework.jdbc.object.*",
+            "jakarta.persistence.*",
+            "javax.persistence.*",
+            "org.hibernate.*",
+            "org.springframework.data.jpa.*",
+            "org.eclipse.persistence.*",
+            "org.apache.openjpa.*",
+            "org.datanucleus.*",
+            "org.mybatis.*",
+            "org.jdbi.v3.*"
+        ],
+        "dependency": "org.jooq:jooq",
+        "message": "Use jOOQ DSL or the project-approved database access layer. Do not use raw JDBC or ORM directly."
+    },
+    "com.example.security.ProcessBuilder": {
+        "replaces": [
+            "java.lang.Runtime",
+            "java.lang.ProcessBuilder"
+        ],
+        "message": "Use the project-approved process execution wrapper."
+    },
+    "com.example.security.SafeHttpClient": {
+        "replaces": [
+            "java.net.URL",
+            "java.net.HttpURLConnection"
+        ],
+        "message": "Use the project-approved SSRF-safe HTTP client."
+    },
+    "<no alternative>": {
+        "replaces": [
+            "java.lang.StringBuilder",
+            "java.io.StringWriter",
+            "com.google.common.base.Joiner",
+            "java.lang.StringBuffer",
+            "java.io.CharArrayWriter",
+            "java.io.PrintWriter"
+        ],
+        "message": "Do not use without explicit user justification."
+    }
+}

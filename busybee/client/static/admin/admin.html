@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BusyBee Admin</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="admin-header">
+    <a href="/main/main.html">BusyBee</a>
+    <h1>Admin</h1>
+</header>
+
+<main class="admin-shell">
+    <section class="search-panel">
+        <label for="userSearch">Search user</label>
+        <div class="search-row">
+            <input id="userSearch" type="search" maxlength="80" autocomplete="off">
+            <button id="searchButton" type="button">Search</button>
+        </div>
+    </section>
+
+    <section class="users-panel">
+        <div id="status" class="status"></div>
+        <div id="users"></div>
+    </section>
+</main>
+
+<script src="/helpers.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

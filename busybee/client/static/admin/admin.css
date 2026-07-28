@@ -1,0 +1,148 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f7f9;
+    color: #20242a;
+}
+
+.admin-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px 24px;
+    background: #1f2933;
+    color: white;
+}
+
+.admin-header a {
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.admin-header h1 {
+    margin: 0;
+    font-size: 1.4rem;
+}
+
+.admin-shell {
+    max-width: 980px;
+    margin: 24px auto;
+    padding: 0 18px;
+}
+
+.search-panel,
+.user-row {
+    border: 1px solid #d8dde6;
+    border-radius: 6px;
+    background: white;
+}
+
+.search-panel {
+    padding: 16px;
+}
+
+.search-panel label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.search-row {
+    display: flex;
+    gap: 8px;
+}
+
+.search-row input {
+    flex: 1;
+    min-width: 0;
+    padding: 9px 10px;
+    border: 1px solid #bfc7d3;
+    border-radius: 4px;
+}
+
+button {
+    border: 1px solid #265f99;
+    border-radius: 4px;
+    background: #2870b8;
+    color: white;
+    cursor: pointer;
+    padding: 9px 12px;
+}
+
+button:disabled {
+    cursor: wait;
+    opacity: 0.65;
+}
+
+.users-panel {
+    margin-top: 18px;
+}
+
+.status {
+    min-height: 22px;
+    margin-bottom: 8px;
+    color: #4b5563;
+}
+
+.user-row {
+    display: grid;
+    grid-template-columns: minmax(150px, 220px) 1fr auto;
+    align-items: start;
+    gap: 16px;
+    margin-bottom: 10px;
+    padding: 14px;
+}
+
+.user-identity {
+    min-width: 0;
+}
+
+.username {
+    display: block;
+    overflow-wrap: anywhere;
+    font-weight: 700;
+}
+
+.admin-badge {
+    display: inline-block;
+    margin-top: 5px;
+    border: 1px solid #c7d2fe;
+    border-radius: 999px;
+    padding: 2px 8px;
+    background: #eef2ff;
+    color: #3730a3;
+    font-size: 0.78rem;
+}
+
+.entitlements {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+    gap: 8px;
+}
+
+.entitlement-option {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 28px;
+}
+
+.entitlement-option input {
+    width: 16px;
+    height: 16px;
+}
+
+.entitlement-option span {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 720px) {
+    .user-row {
+        grid-template-columns: 1fr;
+    }
+
+    .search-row {
+        flex-direction: column;
+    }
+}

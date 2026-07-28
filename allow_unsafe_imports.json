@@ -1,0 +1,26 @@
+{
+    "java.nio.file.Path": {
+        "packages": [
+            "com.imaginary.project.that.is.here.just.as.an.example.package.name"
+        ],
+        "files": [
+            "src/main/java/com/imaginaryProject/security/SafePathFactory.java"
+        ]
+    },
+    "java.lang.Runtime": {
+        "files": [
+            "src/main/java/com/imaginaryProject/process/ApprovedProcessRunner.java"
+        ]
+    },
+    "java.io.StringWriter": {
+        "files": [
+            "src/test/"
+        ]
+    },
+    "java.lang.StringBuffer": {
+        "files": [
+            "src/test/"
+        ]
+    }
+
+}
